@@ -1,0 +1,4 @@
+sqr/loadstate.nut文件下调用sq_RunScript("custom/debug/debug.nut");
+drawCustomUI_AllGrowJob这个函数下调用drawCustomUI_DeBug(obj); 
+setState_AllGrowJob这个函数下调用addSubState(obj, state, datas);
+drawNewDamageUI_AllGrowJob这个函数下调用dofile("debug.c");
